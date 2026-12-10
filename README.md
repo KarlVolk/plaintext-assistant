@@ -1,8 +1,6 @@
 # plaintext-assistant
 
-A personal assistant run by a small local LLM. It keeps your calendar, tasks, notes, finances
-and contacts in plain text files, one entry per line, and changes them only through a few
-validated commands. Every change is a git commit in your data directory.
+A personal assistant able to be run by a small local LLM. It keeps your calendar, tasks, notes, finances and contacts in plain text files. Changes are tracked through git.
 
 <img src="docs/screenshot.png" width="380" alt="The chat: the dashboard, an answer, the next message being typed">
 
@@ -10,18 +8,15 @@ validated commands. Every change is a git commit in your data directory.
 
 - [uv](https://docs.astral.sh/uv/), Python 3.12+, git
 - An OpenAI-compatible chat endpoint. Works well: Qwen4-35B-A3B (4-bit) with tool calls and
-  reasoning.
-- Optional, for speaking to the chat: an OpenAI-compatible transcription endpoint and PipeWire.
+  reasoning or Qwen3.8-27B. Smaller models work but can lack subtle reasoning.
+- Optional for voice input: an OpenAI-compatible transcription endpoint and PipeWire.
 
 ## How it works
 
 1. **Request**: a message, e.g. "Move the dentist to Friday".
-2. **Routing**: one call without reasoning answers true or false per file and whether the message
-   continues the conversation. Files with P(true) > 0.5 are loaded: their format definition and
-   default view.
-3. **ReAct loop**: the model calls tools and reads their results, at most 10 steps, until it
-   replies.
-4. **Commit**: the changed files are committed to the data repo.
+2. **Routing**: The LLM's probabilities are used to decide which files to load: their format definition and default view.
+3. **ReAct loop**: the model calls tools and reads their results until it replies.
+4. **Commit**: the changed files are committed.
 
 The tools the model sees:
 
@@ -34,9 +29,7 @@ The tools the model sees:
 - `date`: a date's weekday and distance from today, or the days between two dates
 - `reply`: the answer, in parts: `changed`, `answer`, `note` or `question`
 
-Each file type is defined in `formats/<name>.md`: grammar, sort order, default view, checks and
-dashboard panel for the code, a few lines of rules for the model. A new file type is a new
-definition (`formats/README.md`).
+Each file type is defined in `formats/<name>.md`: grammar, sort order, default view, checks and dashboard panel for the code, a few lines of rules for the model. A new file type is a new definition (`formats/README.md`).
 
 ## Quickstart
 
