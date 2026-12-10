@@ -1,0 +1,15 @@
+[project]
+name = "plaintext-assistant"
+version = "0.1.0"
+description = "A personal assistant that works by editing plain text files in predefined formats"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

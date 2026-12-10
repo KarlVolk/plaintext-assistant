@@ -1,0 +1,14 @@
+(A) 2026-09-20 Send tax return +taxes due:2026-10-31
+2026-09-25 Fix bike light @home
+x 2026-09-30 2026-09-22 Hand in daycare registration
+2026-10-01 Make winter tire appointment @phone
+(B) 2026-10-02 Write proposal for Jack +work due:2026-10-16
+2026-10-03 Buy present for Anna
+x 2026-10-06 2026-10-04 Return library books @town
+2026-10-06 Buy milk +shopping
+2026-10-06 Buy bread +shopping
+2026-10-07 Buy coffee +shopping
+2026-10-07 Prepare team meeting presentation +work
+2026-10-08 Pay handyman invoice
+2026-10-08 Clean windows @home
+(C) 2026-10-08 Sort photos

@@ -1,0 +1,35 @@
+# Copied to config.toml by `pa init`. Paths are relative to this file or start with ~.
+
+# The data directory: the text files, a git repo of their own (one commit per message).
+data = "~/plaintext"
+# Every conversation is logged in full here, one file per conversation.
+logs = "logs"
+# The dashboard: these files' panels (`panel:` in their format definitions), in this order.
+dashboard = ["agenda", "todo", "contacts"]
+
+# Any OpenAI-compatible chat endpoint (llama.cpp's llama-server, Ollama, vLLM, ...), started separately.
+[llm]
+url = "http://127.0.0.1:8080/v1/chat/completions"
+# The model as the server names it. Benchmarked: Qwen4-35B-A3B (tools, reasoning high).
+model = "qwen4-35b-a3b"
+# Thinking: off, or the chat template's reasoning effort (low, medium, high, ...).
+reasoning = "high"
+temperature = 1.0
+# The language the assistant replies in.
+language = "English"
+# Commands as native tool calls (true) or as ```sh blocks in the reply (false).
+tools = true
+
+# Speaking to the chat: Enter on an empty input line records (pw-record), Enter stops, Esc cancels, and what
+# was said lands in the input line, to be corrected and sent. Needs a server of OpenAI's transcription API,
+# started separately. Without this section, Enter on an empty line does nothing.
+# [asr]
+# url = "http://127.0.0.1:8090/v1/audio/transcriptions"
+# model = "whisper-1"         # as the server names it
+# language = "de"             # what is spoken; leave out for the server to guess
+# source = "bluez_input.XX"   # a PipeWire source (pactl list short sources); leave out for the default
+
+# The two colours on screen that carry meaning, as #rrggbb (everything else is on a gray ladder).
+# [colors]
+# active = "#7e9cd8"     # what you are in: a running appointment, the open question
+# attention = "#ffa066"  # what needs acting on: overdue, a note

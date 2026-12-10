@@ -1,0 +1,13 @@
+2026-09-01 +2850.00 salary Employer
+2026-09-01 -950.00 rent Apartment
+2026-09-12 -61.40 transport Fuel
+2026-09-15 -64.20 food Supermarket
+2026-09-28 -45.00 sport Running shoes
+2026-10-01 +2850.00 salary Employer
+2026-10-01 -950.00 rent Apartment
+2026-10-02 -24.00 leisure Cinema
+2026-10-03 -52.30 food Supermarket
+2026-10-05 -80.00 health Dentist copay
+2026-10-06 -12.50 food Bakery
+2026-10-07 -18.90 food Lunch with Jack
+2026-10-08 -39.90 sport Running socks

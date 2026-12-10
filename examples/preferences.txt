@@ -1,0 +1,2 @@
+[agenda] Run every other day if possible, but always at least one rest day in between.
+[agenda] No appointments before 09:00 on weekends.

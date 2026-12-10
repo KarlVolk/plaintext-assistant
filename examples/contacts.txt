@@ -1,0 +1,5 @@
+Anna Berg: tel:+491700000001 bday:1994-10-10 sister
+Dr. Weber: tel:+49300000002 dentist
+Jack Miller: mail:jack@example.com colleague, project Nordwind
+Lea Wagner: tel:+491600000003 friend
+Max Mayer: neighbor
