@@ -9,6 +9,6 @@ x 2026-10-06 2026-10-04 Return library books @town
 2026-10-06 Buy bread +shopping
 2026-10-07 Buy coffee +shopping
 2026-10-07 Prepare team meeting presentation +work
-2026-10-08 Pay handyman invoice
+2026-10-05 Pay handyman invoice due:2026-10-08
 2026-10-08 Clean windows @home
 (C) 2026-10-08 Sort photos

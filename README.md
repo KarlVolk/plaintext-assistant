@@ -4,6 +4,8 @@ A personal assistant run by a small local LLM. It keeps your calendar, tasks, no
 and contacts in plain text files, one entry per line, and changes them only through a few
 validated commands. Every change is a git commit in your data directory.
 
+<img src="docs/screenshot.png" width="380" alt="The chat: the dashboard, an answer, the next message being typed">
+
 ## Requirements
 
 - [uv](https://docs.astral.sh/uv/), Python 3.12+, git
